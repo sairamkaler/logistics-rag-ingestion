@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+#Data files
+data/
+
+# Generated outputs
+output_data/
+
+# Local vector DB storage (if Qdrant runs locally)
+qdrant_storage/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
