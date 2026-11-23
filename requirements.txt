@@ -1,0 +1,23 @@
+# Ingestion pipeline (Ingestion/main.py)
+# Pinned to the versions installed in .venv (Python 3.11).
+
+# Document parsing
+docling==2.137.0
+docling-core==2.101.1
+pillow==12.3.0
+langchain-text-splitters==1.1.3
+
+# Embeddings (dense: bge-m3 via sentence-transformers; sparse: BM25 via fastembed)
+sentence-transformers==6.1.0
+torch==2.14.1
+fastembed==0.9.0
+
+# Stores
+qdrant-client==1.19.1
+psycopg2-binary==2.9.13
+
+# LLM (image/table summaries)
+anthropic==1.12.1
+
+# Config
+python-dotenv==1.2.3
