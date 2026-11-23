@@ -121,6 +121,9 @@ def process_markdown(
                         "chunk_id": chunk_counter,
                         "title": title,
                         "section": heading or None,
+                        # Markdown has no pages; kept so every point
+                        # shares the same payload schema as PDF chunks.
+                        "page_number": None,
                         "source_document": str(input_doc_path),
                         "document_name": doc_filename,
                         **doc_meta,
